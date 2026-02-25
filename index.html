@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อาชีพ</title>
+    
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1> 👨‍💼 เสียงตามอาชีพ </h1>
+        
+        <label>เลือกอาชีพ:</label>
+        <select id="job_selector">
+            <option value="doctor">หมอ 👨‍⚕️</option>
+            <option value="teacher">ครู 👩‍🏫</option>
+            <option value="chef">เชฟ 👨‍🍳</option>
+            <option value="police">ตำรวจ 👮</option>
+        </select>
+        <br><br>
+
+        <button id="btn_sound">🔊 ฟังเสียงอาชีพ</button>
+
+        <div id="output_display"></div>
+        
+    </div>
+
+    <script type="py" src="./Profession.py"></script>
+
+</body>
+</html>
